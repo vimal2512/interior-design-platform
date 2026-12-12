@@ -1,6 +1,6 @@
 # Git Workflow & Branching Strategy
 
-This repository follows the **Gitflow** branching model combined with **Conventional Commits** and Pull Request quality gates.
+This repository (`https://github.com/vimal2512/interior-design-platform.git`) follows the **Gitflow** branching model combined with **Conventional Commits** and Pull Request quality gates.
 
 ---
 

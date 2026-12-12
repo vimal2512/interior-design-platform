@@ -31,6 +31,13 @@ interior-project/
 - **Node.js** (LTS recommended) and **npm**
 - **Git**
 
+### Clone the Repository
+
+```bash
+git clone https://github.com/vimal2512/interior-design-platform.git
+cd interior-design-platform
+```
+
 ### Running the Backend (`backend/`)
 
 ```bash
@@ -46,9 +53,9 @@ Once running, the default Phase 0 server listens on `http://localhost:3000/` and
 
 ```bash
 npm run build      # Compile TypeScript
-npm run lint       # Run ESLint
-npm test           # Run unit tests
-npm run test:e2e   # Run end-to-end tests
+npm run lint       # Run oxlint
+npm test           # Run unit tests (Vitest)
+npm run test:e2e   # Run end-to-end tests (Vitest)
 ```
 
 ## Gitflow Branch Overview
